@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calculadora científica</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="calc">
+    <header class="topo">
+      <h1>Calculadora</h1>
+      <button id="modo" class="modo" type="button" title="Alternar graus/radianos">RAD</button>
+    </header>
+
+    <div class="visor">
+      <input id="entrada" aria-label="Expressão" autocomplete="off" spellcheck="false" placeholder="Digite: 2pi + sqrt(16)" />
+      <output id="resultado" aria-live="polite">0</output>
+    </div>
+
+    <div class="teclas" id="teclas">
+      <button data-ins="sin(">sin</button><button data-ins="cos(">cos</button><button data-ins="tan(">tan</button><button data-ins="ln(">ln</button><button data-ins="log(">log</button>
+      <button data-ins="asin(">asin</button><button data-ins="acos(">acos</button><button data-ins="atan(">atan</button><button data-ins="sqrt(">√</button><button data-ins="^">xʸ</button>
+      <button data-ins="pi">π</button><button data-ins="e">e</button><button data-ins="!">n!</button><button data-ins="(">(</button><button data-ins=")">)</button>
+      <button data-ins="7" class="num">7</button><button data-ins="8" class="num">8</button><button data-ins="9" class="num">9</button><button data-acao="apagar" class="fn">⌫</button><button data-acao="limpar" class="fn">C</button>
+      <button data-ins="4" class="num">4</button><button data-ins="5" class="num">5</button><button data-ins="6" class="num">6</button><button data-ins="*" class="op">×</button><button data-ins="/" class="op">÷</button>
+      <button data-ins="1" class="num">1</button><button data-ins="2" class="num">2</button><button data-ins="3" class="num">3</button><button data-ins="+" class="op">+</button><button data-ins="-" class="op">−</button>
+      <button data-ins="0" class="num">0</button><button data-ins="." class="num">,</button><button data-ins="ans">ans</button><button data-ins="%" class="op">mod</button><button data-acao="igual" class="igual">=</button>
+    </div>
+
+    <section class="historico">
+      <h2>Histórico</h2>
+      <ol id="historico"></ol>
+    </section>
+  </main>
+
+  <script src="calc.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
